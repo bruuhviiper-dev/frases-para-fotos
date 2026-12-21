@@ -85,7 +85,7 @@ class MoreScreen extends StatelessWidget {
                 children: [
                   const Text('✨', style: TextStyle(fontSize: 18)),
                   const SizedBox(width: 8),
-                  Text('Mais apps da Phantom',
+                  Text('Mais apps da Beggins',
                       style: Theme.of(context).textTheme.titleMedium?.copyWith(
                           fontWeight: FontWeight.w900)),
                 ],
