@@ -1,4 +1,4 @@
-name: oracoes
+﻿name: oracoes
 description: "A new Flutter project."
 # The following line prevents the package from being accidentally published to
 # pub.dev using `flutter pub publish`. This is preferred for private packages.
@@ -48,10 +48,10 @@ dependencies:
   in_app_review: ^2.0.10
   google_mobile_ads: ^5.3.1
 
-  # Fotos reais grátis (Unsplash) com cache offline em disco
+  # Fotos reais grÃ¡tis (Unsplash) com cache offline em disco
   cached_network_image: ^3.4.1
 
-  # Compras no app (Google Play Billing) — remover anúncios (no_ads)
+  # Compras no app (Google Play Billing) â€” remover anÃºncios (no_ads)
   in_app_purchase: ^3.2.0
 
 dev_dependencies:
