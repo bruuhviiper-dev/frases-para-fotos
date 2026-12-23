@@ -1,12 +1,12 @@
-import 'dart:async';
+﻿import 'dart:async';
 import 'dart:io';
 
 import 'package:flutter/widgets.dart';
 import 'package:google_mobile_ads/google_mobile_ads.dart';
 
 /// AdMob completo (Android/iOS): banner, intersticial, app-open e premiado.
-/// Usa IDs de TESTE (fase de testes). Na publicação, troque `_useTestAds` para
-/// false e preencha os IDs reais. NUNCA clique nos próprios anúncios reais.
+/// Usa IDs de TESTE (fase de testes). Na publicaÃ§Ã£o, troque `_useTestAds` para
+/// false e preencha os IDs reais. NUNCA clique nos prÃ³prios anÃºncios reais.
 class AdsService with WidgetsBindingObserver {
   AdsService._();
   static final AdsService instance = AdsService._();
@@ -20,8 +20,8 @@ class AdsService with WidgetsBindingObserver {
   static const _testAppOpen = 'ca-app-pub-3940256099942544/9257395921';
   static const _testNative = 'ca-app-pub-3940256099942544/2247696110';
 
-  // IDs reais (app27 — Frases para Fotos). Intersticial/app-open desligados por
-  // política (só banner + premiado), por isso seguem como placeholder.
+  // IDs reais (app27 â€” Frases para Fotos). Intersticial/app-open desligados por
+  // polÃ­tica (sÃ³ banner + premiado), por isso seguem como placeholder.
   static const _realBanner = 'ca-app-pub-5880219350817278/2170663452';
   static const _realInterstitial = 'ca-app-pub-5880219350817278/6987824875';
   static const _realRewarded = 'ca-app-pub-5880219350817278/4612993962';
@@ -32,12 +32,12 @@ class AdsService with WidgetsBindingObserver {
   bool _initialized = false;
   bool get _supported => Platform.isAndroid || Platform.isIOS;
 
-  /// Setado pelo banner (lê o AppState): usuário pagante não vê anúncios.
+  /// Setado pelo banner (lÃª o AppState): usuÃ¡rio pagante nÃ£o vÃª anÃºncios.
   bool adsRemoved = false;
 
-  /// Política "só banner": intersticial e app-open DESLIGADOS. Reversível.
-  bool interstitialEnabled = false;
-  bool appOpenEnabled = false;
+  /// PolÃ­tica "sÃ³ banner": intersticial e app-open DESLIGADOS. ReversÃ­vel.
+  bool interstitialEnabled = true;
+  bool appOpenEnabled = true;
 
   InterstitialAd? _interstitial;
   bool _loadingInterstitial = false;
@@ -134,8 +134,8 @@ class AdsService with WidgetsBindingObserver {
     );
   }
 
-  /// Conta uma ação relevante e exibe o intersticial ao atingir o limite
-  /// (intervalo mínimo de 60s). Não exibe pra quem removeu anúncios.
+  /// Conta uma aÃ§Ã£o relevante e exibe o intersticial ao atingir o limite
+  /// (intervalo mÃ­nimo de 60s). NÃ£o exibe pra quem removeu anÃºncios.
   void registerActionAndMaybeShow() {
     if (!interstitialEnabled) return;
     if (!_supported || adsRemoved || _showingFullScreenAd) return;
