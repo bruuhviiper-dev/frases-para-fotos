@@ -19,6 +19,7 @@ import 'services/app_state.dart';
 import 'services/notification_service.dart';
 import 'services/purchase_service.dart';
 import 'widgets/banner_ad.dart';
+import 'services/rate_prompt.dart';
 
 /// Navegador raiz do app.
 final GlobalKey<NavigatorState> rootNavigatorKey = GlobalKey<NavigatorState>();
@@ -156,6 +157,14 @@ class _HomeShellState extends State<HomeShell> {
         onGenerateRoute: (settings) =>
             MaterialPageRoute(builder: (_) => _roots[i], settings: settings),
       );
+
+  @override
+  void initState() {
+    super.initState();
+    WidgetsBinding.instance.addPostFrameCallback((_) {
+      if (mounted) RatePrompt.checkOnOpen(context: context);
+    });
+  }
 
   @override
   Widget build(BuildContext context) {
