@@ -190,7 +190,7 @@ class AdsService with WidgetsBindingObserver {
     if (!_supported || adsRemoved || _showingFullScreenAd) return;
     final now = DateTime.now();
     if (_lastAppOpenShown != null &&
-        now.difference(_lastAppOpenShown!) < const Duration(minutes: 4)) {
+        now.difference(_lastAppOpenShown!) < const Duration(minutes: 2)) {
       return;
     }
     final ad = _appOpenAd;
