@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+﻿import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'package:flutter_localizations/flutter_localizations.dart';
 import 'package:google_fonts/google_fonts.dart';
@@ -255,8 +255,8 @@ class _HomeShellState extends State<HomeShell> {
                 selectedIcon: const Icon(Icons.favorite_rounded),
                 label: Lang.t('Favoritos', 'Favorites', 'Favoritos')),
             NavigationDestination(
-                icon: Icon(Icons.more_horiz_rounded),
-                selectedIcon: Icon(Icons.more_horiz_rounded),
+                icon: Badge(backgroundColor: const Color(0xFF0D9488), smallSize: 8, child: const Icon(Icons.more_horiz_rounded)),
+                selectedicon: Badge(backgroundColor: const Color(0xFF0D9488), smallSize: 8, child: const Icon(Icons.more_horiz_rounded)),
                 label: Lang.t('Mais', 'More', 'Más')),
                 ],
               ),
