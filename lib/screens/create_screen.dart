@@ -183,6 +183,11 @@ class _CreateScreenState extends State<CreateScreen> {
               : Lang.t('Feito no app Frases para Fotos 📸',
                   'Made with Photo Captions 📸',
                   'Hecho con Frases para Fotos 📸'));
+    } catch (_) {
+      if (mounted) {
+        ScaffoldMessenger.of(context).showSnackBar(
+          const SnackBar(content: Text('Não foi possível compartilhar. Tente novamente.')));
+      }
     } finally {
       if (mounted) setState(() => _busy = false);
     }
