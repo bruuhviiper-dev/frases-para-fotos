@@ -115,7 +115,7 @@ Future<void> shareVerseImage(GlobalKey key) async {
   final file = File(
       '${dir.path}/mensagem_${DateTime.now().millisecondsSinceEpoch}.png');
   await file.writeAsBytes(bytes);
-  await Share.shareXFiles([XFile(file.path)]);
+  await SharePlus.instance.share(ShareParams(files: [XFile(file.path)]));
   await RatePrompt.registerPositiveAction();
 }
 
