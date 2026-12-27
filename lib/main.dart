@@ -256,7 +256,7 @@ class _HomeShellState extends State<HomeShell> {
                 label: Lang.t('Favoritos', 'Favorites', 'Favoritos')),
             NavigationDestination(
                 icon: Badge(backgroundColor: const Color(0xFF0D9488), smallSize: 8, child: const Icon(Icons.more_horiz_rounded)),
-                selectedicon: Badge(backgroundColor: const Color(0xFF0D9488), smallSize: 8, child: const Icon(Icons.more_horiz_rounded)),
+                selectedIcon: Badge(backgroundColor: const Color(0xFF0D9488), smallSize: 8, child: const Icon(Icons.more_horiz_rounded)),
                 label: Lang.t('Mais', 'More', 'Más')),
                 ],
               ),

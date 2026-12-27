@@ -6,7 +6,7 @@ class ShareHelper {
   ShareHelper._();
 
   static Future<void> share(String text) async {
-    await SharePlus.instance.share(ShareParams(text: text));
+    await Share.share(text);
   }
 
   static Future<void> copy(String text) async {

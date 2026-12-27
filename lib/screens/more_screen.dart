@@ -92,7 +92,7 @@ class MoreScreen extends StatelessWidget {
             leading: const Icon(Icons.share_rounded),
             title: const Text('Compartilhar o app'),
             subtitle: const Text('Indique para os amigos'),
-            onTap: () => SharePlus.instance.share(ShareParams(text: 'Conheça o ${AppInfo.appName}! ${AppInfo.playUrl}')),
+            onTap: () => Share.share('Conheça o ${AppInfo.appName}! ${AppInfo.playUrl}'),
           ),
           const SizedBox(height: 8),
           Padding(
