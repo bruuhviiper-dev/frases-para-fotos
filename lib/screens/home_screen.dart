@@ -10,6 +10,7 @@ import '../data/story_backgrounds.dart';
 import '../data/verses.dart';
 import '../l10n/lang.dart';
 import '../services/app_state.dart';
+import '../widgets/native_ad.dart';
 import '../widgets/share_helper.dart';
 import '../widgets/verse_image.dart';
 import 'category_screen.dart';
@@ -58,6 +59,7 @@ class HomeScreen extends StatelessWidget {
             padding: const EdgeInsets.fromLTRB(16, 14, 16, 8),
             child: _MessageOfDay(),
           ),
+          if (!state.adsRemoved) const NativeAdInline(),
           Padding(
             padding: const EdgeInsets.fromLTRB(20, 14, 12, 8),
             child: Row(
